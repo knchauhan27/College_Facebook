@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f6">
+  <title>College Student Directory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">PERSONAL REFERENCE</p>
+        <h1>Student directory</h1>
+        <p class="subtitle">A private, searchable directory of your college batches.</p>
+      </div>
+      <button id="logoutButton" class="button button-quiet hidden" type="button">Sign out</button>
+    </header>
+
+    <section id="loginPanel" class="login-panel panel">
+      <div class="login-copy">
+        <span class="lock-mark" aria-hidden="true">✦</span>
+        <h2>Your private directory</h2>
+        <p>Sign in with the Supabase account you create for this project.</p>
+      </div>
+      <form id="loginForm" class="login-form">
+        <label for="emailInput">Email address</label>
+        <input id="emailInput" type="email" autocomplete="username" required placeholder="you@example.com">
+        <label for="passwordInput">Password</label>
+        <input id="passwordInput" type="password" autocomplete="current-password" required placeholder="Your password">
+        <button class="button button-primary" type="submit">Sign in</button>
+        <p id="loginMessage" class="form-message" role="status"></p>
+      </form>
+    </section>
+
+    <section id="directoryPanel" class="hidden">
+      <div class="summary-row">
+        <div>
+          <h2>All students</h2>
+          <p id="resultCount" class="muted">Loading students…</p>
+        </div>
+        <button id="refreshButton" class="button button-quiet" type="button">↻ Refresh</button>
+      </div>
+
+      <section class="filters panel" aria-label="Search and filters">
+        <div class="search-wrap">
+          <label for="searchInput">Search by name</label>
+          <input id="searchInput" type="search" placeholder="Start typing a student's name…">
+        </div>
+        <div class="filter-grid">
+          <div>
+            <label for="genderFilter">Gender</label>
+            <select id="genderFilter"><option value="">All genders</option><option value="M">Male</option><option value="F">Female</option></select>
+          </div>
+          <div>
+            <label for="batchFilter">Batch</label>
+            <select id="batchFilter"><option value="">All batches</option></select>
+          </div>
+          <div>
+            <label for="categoryFilter">Admission category</label>
+            <select id="categoryFilter">
+              <option value="">All categories</option>
+              <option value="OP">OP</option><option value="SE">SE / SEBC</option>
+              <option value="SC">SC</option><option value="ST">ST</option>
+              <option value="NRI">NRI</option><option value="MQ">MQ</option>
+            </select>
+          </div>
+          <div>
+            <label for="seatFilter">Seat type</label>
+            <select id="seatFilter"><option value="">All seat types</option></select>
+          </div>
+          <div>
+            <label for="sortFilter">Sort by</label>
+            <select id="sortFilter">
+              <option value="name-asc">Name (A–Z)</option>
+              <option value="name-desc">Name (Z–A)</option>
+              <option value="score-desc">NEET score (high–low)</option>
+              <option value="score-asc">NEET score (low–high)</option>
+              <option value="batch-desc">Batch (newest first)</option>
+              <option value="batch-asc">Batch (oldest first)</option>
+            </select>
+          </div>
+        </div>
+        <div class="filter-footer">
+          <span id="activeFilterText" class="muted">Showing all students</span>
+          <button id="clearFiltersButton" class="text-button" type="button">Clear filters</button>
+        </div>
+      </section>
+
+      <div id="statusMessage" class="status-message" role="status"></div>
+      <section id="studentGrid" class="student-grid" aria-live="polite"></section>
+      <div id="emptyState" class="empty-state hidden">
+        <div class="empty-icon">⌕</div>
+        <h3>No students found</h3>
+        <p>Try changing your search or filters.</p>
+      </div>
+    </section>
+  </main>
+
+  <input id="photoInput" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

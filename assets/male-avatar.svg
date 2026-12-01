@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<rect width="240" height="240" fill="#a9d8c9"/><circle cx="120" cy="105" r="67" fill="#f2bd8d"/>
+<path d="M51 103Q44 27 117 24Q190 24 190 105L178 88Q153 83 130 58Q111 88 62 92Z" fill="#5b3927"/>
+<path d="M36 240Q42 171 93 164L120 190L147 164Q198 171 204 240Z" fill="#f18a21"/>
+<path d="M91 163L120 193L149 163L139 151H101Z" fill="#fff4df"/>
+<circle cx="94" cy="111" r="5" fill="#49352d"/><circle cx="146" cy="111" r="5" fill="#49352d"/>
+<path d="M105 137Q120 151 135 137" fill="none" stroke="#a94d3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M73 74Q84 38 121 39Q159 36 171 73Q154 60 139 49Q112 70 73 74Z" fill="#5b3927"/>
+</svg>

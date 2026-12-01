@@ -1,0 +1,110 @@
+[
+  {
+    "sr": 1,
+    "gender": "M",
+    "student_name": "PARIKH VED DHAVAL",
+    "neet_score": 624,
+    "admission_category": "OP",
+    "seat_type": "GQ",
+    "batch": 2022
+  },
+  {
+    "sr": 5,
+    "gender": "M",
+    "student_name": "RAHUL L SHETH",
+    "neet_score": 592,
+    "admission_category": "OP",
+    "seat_type": "GQ",
+    "batch": 2022
+  },
+  {
+    "sr": 13,
+    "gender": "M",
+    "student_name": "JITESH JAIN",
+    "neet_score": 588,
+    "admission_category": "OP",
+    "seat_type": "GQ",
+    "batch": 2022
+  },
+  {
+    "sr": 14,
+    "gender": "M",
+    "student_name": "MEET UMESHBHAI PATEL",
+    "neet_score": 587,
+    "admission_category": "OP",
+    "seat_type": "GQ",
+    "batch": 2022
+  },
+  {
+    "sr": 16,
+    "gender": "M",
+    "student_name": "ROY ANMOL SALIMBHAI",
+    "neet_score": 585,
+    "admission_category": "OP",
+    "seat_type": "GQ",
+    "batch": 2022
+  },
+  {
+    "sr": 19,
+    "gender": "M",
+    "student_name": "SHAH HET PRANAVBHAI",
+    "neet_score": 583,
+    "admission_category": "OP",
+    "seat_type": "GQ",
+    "batch": 2022
+  },
+  {
+    "sr": 20,
+    "gender": "M",
+    "student_name": "PRANSHU GIRIJASHANKAR UPADHYAY",
+    "neet_score": 583,
+    "admission_category": "OP",
+    "seat_type": "GQ",
+    "batch": 2022
+  },
+  {
+    "sr": 21,
+    "gender": "M",
+    "student_name": "GANDHI AAGAM NIRAVKUMAR",
+    "neet_score": 583,
+    "admission_category": "OP",
+    "seat_type": "GQ",
+    "batch": 2022
+  },
+  {
+    "sr": 26,
+    "gender": "M",
+    "student_name": "BENGANI DIVYA PRATAP",
+    "neet_score": 580,
+    "admission_category": "OP",
+    "seat_type": "GQ",
+    "batch": 2022
+  },
+  {
+    "sr": 27,
+    "gender": "M",
+    "student_name": "PATEL DHRUVILKUMAR PANKAJBHAI",
+    "neet_score": 579,
+    "admission_category": "OP",
+    "seat_type": "GQ",
+    "batch": 2022
+  },
+  {
+    "sr": 28,
+    "gender": "M",
+    "student_name": "VISHAL RANPARIYA",
+    "neet_score": 579,
+    "admission_category": "OP",
+    "seat_type": "GQ",
+    "batch": 2022
+  },
+  {
+    "sr": 33,
+    "gender": "M",
+    "student_name": "ARYAN MAUR",
+    "neet_score": 577,
+    "admission_category": "OP",
+    "seat_type": "GQ",
+    "batch": 2022
+  }
+]
